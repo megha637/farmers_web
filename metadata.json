@@ -1,0 +1,6 @@
+{
+  "name": "Local Farmer Market Information System",
+  "description": "Direct farm-to-buyer agricultural marketplace connecting local farmers and buyers with location-based crop discovery, live camera crop listings, and transparent delivery pricing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
